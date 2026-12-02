@@ -21,13 +21,13 @@
       background: var(--bg);
       color: var(--ink);
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 13.5px;
-      line-height: 1.48;
+      font-size: 13.2px;
+      line-height: 1.46;
       -webkit-font-smoothing: antialiased;
     }
 
     .toolbar {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto 14px;
       display: flex;
       justify-content: space-between;
@@ -36,10 +36,7 @@
       flex-wrap: wrap;
     }
 
-    .toolbar span {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
+    .toolbar span { font-size: 12.5px; color: var(--muted); }
 
     .btn {
       font: inherit;
@@ -52,14 +49,15 @@
       background: var(--accent);
       color: #fff;
       text-decoration: none;
+      display: inline-block;
     }
     .btn:hover { opacity: 0.92; }
 
     .page {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       background: #fff;
-      padding: 36px 44px;
+      padding: 34px 42px;
       border-radius: 8px;
       box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
     }
@@ -67,55 +65,38 @@
     header {
       border-bottom: 2px solid var(--ink);
       padding-bottom: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 15px;
     }
 
-    h1 {
-      margin: 0 0 4px;
-      font-size: 26px;
-      letter-spacing: -0.4px;
-      font-weight: 800;
-    }
-
-    .subtitle {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
+    h1 { margin: 0 0 3px; font-size: 25px; letter-spacing: -0.4px; font-weight: 800; }
+    .subtitle { font-size: 13.5px; font-weight: 600; color: var(--accent); margin-bottom: 7px; }
 
     .contact {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 14px;
-      font-size: 12.5px;
+      gap: 4px 12px;
+      font-size: 12.2px;
       color: var(--muted);
     }
-
-    .contact a {
-      color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px dotted var(--rule);
-    }
+    .contact a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--rule); }
     .contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
-    section { margin-bottom: 16px; }
+    section { margin-bottom: 15px; }
     section:last-child { margin-bottom: 0; }
 
     h2 {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.9px;
       color: var(--accent);
       border-bottom: 1px solid var(--rule);
       padding-bottom: 3px;
-      margin: 0 0 9px;
+      margin: 0 0 8px;
     }
 
     p { margin: 0 0 6px; }
-
-    .item { margin-bottom: 12px; }
+    .item { margin-bottom: 10px; }
     .item:last-child { margin-bottom: 0; }
 
     .item-head {
@@ -126,41 +107,38 @@
       gap: 6px;
     }
 
-    .item-title { font-weight: 700; font-size: 14px; }
+    .item-title { font-weight: 700; font-size: 13.5px; }
+    .item-sub { font-size: 12.5px; color: var(--muted); }
     .item-links { font-size: 12px; color: var(--muted); }
     .item-links a { color: var(--accent); text-decoration: none; }
     .item-links a:hover { text-decoration: underline; }
 
-    .tech-line {
-      font-size: 12px;
-      color: var(--muted);
-      font-style: italic;
-      margin: 2px 0 4px;
-    }
-
-    ul {
-      margin: 4px 0 0;
-      padding-left: 18px;
-    }
-
-    li { margin-bottom: 3px; }
+    .tech-line { font-size: 12px; color: var(--muted); font-style: italic; margin: 1px 0 3px; }
+    ul { margin: 3px 0 0; padding-left: 18px; }
+    li { margin-bottom: 2.5px; }
 
     .skills-grid {
       display: grid;
-      grid-template-columns: 150px 1fr;
-      gap: 5px 12px;
-      font-size: 13px;
+      grid-template-columns: 148px 1fr;
+      gap: 4px 12px;
+      font-size: 12.8px;
     }
     .skill-lbl { font-weight: 700; color: var(--ink); }
 
-    @media (max-width: 640px) {
-      .page { padding: 24px 20px; }
-      .skills-grid { grid-template-columns: 1fr; gap: 2px; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 20px;
+    }
+
+    @media (max-width: 660px) {
+      .page { padding: 22px 18px; }
+      .skills-grid, .two-col { grid-template-columns: 1fr; gap: 3px; }
     }
 
     @media print {
       @page { margin: 0.45in; size: letter; }
-      body { background: #fff; padding: 0; font-size: 12.2px; }
+      body { background: #fff; padding: 0; font-size: 12px; }
       .toolbar { display: none; }
       .page { box-shadow: none; padding: 0; max-width: 100%; border-radius: 0; }
       a { color: var(--ink) !important; border-bottom: none !important; }
@@ -170,7 +148,7 @@
 <body>
 
   <div class="toolbar">
-    <span>ATS-friendly 1-page resume · Click <b>Print / Save as PDF</b> or download the fillable PDF form</span>
+    <span>Synced with your LinkedIn profile · Click <b>Editable PDF Form</b> or <b>Print / Save as PDF</b></span>
     <div style="display:flex; gap:8px; flex-wrap:wrap;">
       <a class="btn" href="Anumoy_Dasmaji_Resume_Editable.pdf" download style="background:#0f172a;">⬇ Editable PDF Form</a>
       <button class="btn" onclick="window.print()">🖨 Print / Save as PDF</button>
@@ -180,8 +158,10 @@
   <main class="page">
     <header>
       <h1>Anumoy Dasmaji</h1>
-      <div class="subtitle">Data Science &amp; System Design</div>
+      <div class="subtitle">Data Science &amp; System Design | Interactive AI Engineering</div>
       <div class="contact">
+        <span>India</span>
+        <span>•</span>
         <span>URN: <b>E26B07F0715</b></span>
         <span>•</span>
         <a href="mailto:anumoydasmaji@gmail.com">anumoydasmaji@gmail.com</a>
@@ -197,24 +177,45 @@
     <section>
       <h2>Summary</h2>
       <p>
-        Engineering student focused on <b>Data Science</b> and <b>System Design</b>. I like building practical tools where you can actually see how data moves through a system—whether that's streaming responses from an LLM, tracking latency and token speed, or turning plain text into speech waveforms in the browser.
+        Computer Science &amp; AI undergraduate focused on <b>Data Science</b>, <b>System Design</b>, and <b>Quantitative Analysis</b>.
+        I like building practical tools where you can actually see how data moves through a system—whether that's streaming LLM responses with live latency telemetry, turning text into speech waveforms in the browser, or solving quantitative research challenges.
       </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Newton School of Technology × Ajeenkya DY Patil University</span>
+          <span class="item-links">2026 – 2030</span>
+        </div>
+        <div class="item-sub">B.Tech in Computer Science &amp; AI/ML · URN: <b>E26B07F0715</b></div>
+        <div class="tech-line">Coursework &amp; Focus: Quantitative Finance, Statistical Data Analysis, System Design, OOP, GitHub</div>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Delhi Public School, NTPC Vidyut Nagar</span>
+          <span class="item-links">2012 – 2026</span>
+        </div>
+        <div class="item-sub">Senior Secondary (Class XII), PCMB (Physics, Chemistry, Mathematics, Biology)</div>
+        <div class="tech-line">Activities: Students Council House Sports Captain (2024–25), Cricket &amp; Table Tennis</div>
+      </div>
     </section>
 
     <section>
       <h2>Areas of Focus &amp; Technical Skills</h2>
       <div class="skills-grid">
-        <div class="skill-lbl">Data Science</div>
-        <div>Python, NumPy, Pandas, data cleaning, exploratory analysis, NLP, mel-spectrograms, signal &amp; audio processing</div>
+        <div class="skill-lbl">Data Science &amp; Quant</div>
+        <div>Python, NumPy, Pandas, Statistical Data Analysis, Quantitative Finance &amp; Research, Financial Analysis, NLP, Mel-Spectrograms, Signal Processing</div>
 
         <div class="skill-lbl">System Design</div>
-        <div>Streaming APIs (SSE), latency &amp; throughput tracking (TTFT, T/s), multi-stage pipelines, fallback handling</div>
+        <div>Streaming APIs (SSE), Latency &amp; Throughput Telemetry (TTFT, T/s), Multi-Stage Pipelines, Fallback Handling</div>
 
-        <div class="skill-lbl">Web &amp; Audio</div>
-        <div>JavaScript (ES6+), HTML5, CSS3, Canvas 2D, Web Audio API, Web Speech API</div>
+        <div class="skill-lbl">Web &amp; Programming</div>
+        <div>JavaScript (ES6+), Object-Oriented Programming (OOP), HTML5, CSS3, Canvas 2D, Web Audio API, Web Speech API</div>
 
-        <div class="skill-lbl">Tools</div>
-        <div>Git, GitHub, Vercel, Groq API, Whisper</div>
+        <div class="skill-lbl">Tools &amp; Soft Skills</div>
+        <div>Git, GitHub, Vercel, Groq API, Whisper, Leadership, Presentation Skills, Reasoning &amp; Aptitude</div>
       </div>
     </section>
 
@@ -229,11 +230,11 @@
             <a href="https://github.com/anumoydasmaji-cpu/anumoy-groq-playground" target="_blank" rel="noopener">GitHub</a>
           </span>
         </div>
-        <div class="tech-line">JavaScript, Groq API, SSE Streaming, Whisper, Vercel</div>
+        <div class="tech-line">JavaScript, Groq API, SSE Streaming, Whisper, Data Analysis, GitHub</div>
         <ul>
           <li>Built an LLM playground that streams responses token-by-token over Server-Sent Events (SSE), with controls for temperature, top-p, max tokens, stop sequences, and JSON mode.</li>
-          <li>Added live telemetry to measure Time-to-First-Token (TTFT), total latency, tokens per second (T/s), and estimated API cost, along with a collapsible view for reasoning models.</li>
-          <li>Created a side-by-side Battle Arena to race two models on the same prompt, plus a Whisper tab for microphone recording and audio transcription.</li>
+          <li>Added live telemetry to measure Time-to-First-Token (TTFT), latency, tokens per second (T/s), and estimated cost, plus a collapsible Chain-of-Thought view for reasoning models.</li>
+          <li>Created a side-by-side Battle Arena to race two models on the same prompt, alongside a Whisper lab for microphone recording and audio transcription.</li>
         </ul>
       </div>
 
@@ -247,35 +248,75 @@
         </div>
         <div class="tech-line">JavaScript, Web Audio API, Web Speech API, Canvas 2D</div>
         <ul>
-          <li>Built a 5-step Text-to-Speech visualizer that breaks down text normalization (numbers, currency, dates, abbreviations), grapheme-to-phoneme lookup, and pitch/duration planning.</li>
-          <li>Plotted an interactive 80-band mel-spectrogram heatmap and pitch contour on Canvas so users can hover over any frame to inspect the frequency and active phoneme.</li>
-          <li>Wrote a basic formant synthesizer from scratch using Web Audio API bandpass filters that plays back the spoken text and exports a 16-bit WAV file.</li>
+          <li>Built a 5-step Text-to-Speech visualizer covering text normalization, grapheme-to-phoneme lookup, prosody/F0 contour planning, an interactive 80-band mel-spectrogram heatmap, and a Web Audio formant synthesizer with 16-bit WAV export.</li>
         </ul>
       </div>
 
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">Personal Portfolio &amp; GitHub Profile</span>
-          <span class="item-links">
-            <a href="https://anumoy-portfolio.vercel.app" target="_blank" rel="noopener">Live Demo</a> ·
-            <a href="https://github.com/anumoydasmaji-cpu/anumoy-portfolio" target="_blank" rel="noopener">GitHub</a>
-          </span>
+      <div class="two-col">
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Filed. (Storage Web)</span>
+            <span class="item-links"><a href="https://filed-frontdesk.lovable.app/" target="_blank" rel="noopener">Live Demo</a></span>
+          </div>
+          <div class="tech-line">Python, File Management UI</div>
+          <p>Built a clean file-manager interface supporting reading, uploading, writing, and deleting files by use case.</p>
         </div>
-        <div class="tech-line">HTML5, CSS3, JavaScript, Vercel</div>
-        <ul>
-          <li>Put together a clean, responsive portfolio with light/dark mode and skill filters to showcase my Data Science and System Design work.</li>
-        </ul>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Student Management UI</span>
+            <span class="item-links"><a href="https://grade-galaxy-glider.lovable.app/" target="_blank" rel="noopener">Live Demo</a></span>
+          </div>
+          <div class="tech-line">OOP, School Registry UI</div>
+          <p>Created a school registry interface for students and teachers to manage marks, roll numbers, and employee IDs.</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:8px;">
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Personal Portfolio</span>
+            <span class="item-links">
+              <a href="https://anumoy-portfolio.vercel.app" target="_blank" rel="noopener">Live Demo</a> ·
+              <a href="https://github.com/anumoydasmaji-cpu/anumoy-portfolio" target="_blank" rel="noopener">GitHub</a>
+            </span>
+          </div>
+          <p>Responsive dark/light portfolio showcasing Data Science and System Design projects.</p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Restaurant Menu UI</span>
+          </div>
+          <div class="tech-line">Python, Dictionaries</div>
+          <p>Interactive restaurant menu and order lookup interface built using Python dictionaries.</p>
+        </div>
       </div>
     </section>
 
     <section>
-      <h2>Education</h2>
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">Undergraduate Engineering Student — URN: E26B07F0715</span>
-          <span class="item-links">2026</span>
+      <h2>Honors, Certifications &amp; Competitions</h2>
+      <ul>
+        <li><b>WorldQuant BRAIN Challenge — Gold, Silver &amp; Bronze Achievements:</b> Quantitative Finance &amp; Statistical Data Analysis research challenges (WorldQuant).</li>
+        <li><b>ICPC 2026:</b> Participated in the ICPC 2026 Preliminary Online Round (October 2026).</li>
+        <li><b>Quantitative Analytics:</b> Newton School of Technology — Money Challenge Event.</li>
+        <li><b>Olympiads:</b> 1st Rank in School — International General Knowledge Olympiad (SOF); Bronze Medal (North Zone) — International Reasoning &amp; Aptitude Olympiad (SilverZone); National Science Olympiad (SOF).</li>
+        <li><b>Certifications:</b> Python &amp; JavaScript Academic Achievements (Simplilearn).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Leadership, Volunteering &amp; Languages</h2>
+      <div class="two-col">
+        <div>
+          <ul>
+            <li><b>AIESEC Member</b> — AIESEC in India (Pune)</li>
+            <li><b>House Sports Captain (2024–25)</b> — Delhi Public School, NTPC Vidyut Nagar</li>
+          </ul>
         </div>
-        <div class="tech-line">Focus: Data Science, System Design, Machine Learning &amp; Speech Processing</div>
+        <div>
+          <p><b>Languages:</b> Hindi (Full Professional), Bengali (Professional Working), English (Limited Working · Duolingo 80), German (Elementary · Duolingo 10)</p>
+        </div>
       </div>
     </section>
   </main>
