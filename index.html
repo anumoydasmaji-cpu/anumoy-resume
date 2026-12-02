@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anumoy Dasmaji — Resume</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --rule: #cbd5e1;
+      --bg: #f1f5f9;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar span {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .btn {
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.92; }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 36px 44px;
+      border-radius: 8px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 26px;
+      letter-spacing: -0.4px;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--rule);
+    }
+    .contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    section { margin-bottom: 16px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 3px;
+      margin: 0 0 9px;
+    }
+
+    p { margin: 0 0 6px; }
+
+    .item { margin-bottom: 12px; }
+    .item:last-child { margin-bottom: 0; }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .item-title { font-weight: 700; font-size: 14px; }
+    .item-links { font-size: 12px; color: var(--muted); }
+    .item-links a { color: var(--accent); text-decoration: none; }
+    .item-links a:hover { text-decoration: underline; }
+
+    .tech-line {
+      font-size: 12px;
+      color: var(--muted);
+      font-style: italic;
+      margin: 2px 0 4px;
+    }
+
+    ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+    }
+
+    li { margin-bottom: 3px; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 5px 12px;
+      font-size: 13px;
+    }
+    .skill-lbl { font-weight: 700; color: var(--ink); }
+
+    @media (max-width: 640px) {
+      .page { padding: 24px 20px; }
+      .skills-grid { grid-template-columns: 1fr; gap: 2px; }
+    }
+
+    @media print {
+      @page { margin: 0.45in; size: letter; }
+      body { background: #fff; padding: 0; font-size: 12.2px; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; padding: 0; max-width: 100%; border-radius: 0; }
+      a { color: var(--ink) !important; border-bottom: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span>ATS-friendly 1-page resume · Click <b>Print / Save as PDF</b> to export</span>
+    <button class="btn" onclick="window.print()">⬇ Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Anumoy Dasmaji</h1>
+      <div class="subtitle">Data Science &amp; System Design | Interactive AI Engineering</div>
+      <div class="contact">
+        <span>URN: <b>E26B07F0715</b></span>
+        <span>•</span>
+        <a href="mailto:anumoydasmaji@gmail.com">anumoydasmaji@gmail.com</a>
+        <span>•</span>
+        <a href="https://anumoy-portfolio.vercel.app" target="_blank" rel="noopener">anumoy-portfolio.vercel.app</a>
+        <span>•</span>
+        <a href="https://github.com/anumoydasmaji-cpu" target="_blank" rel="noopener">github.com/anumoydasmaji-cpu</a>
+        <span>•</span>
+        <a href="https://www.linkedin.com/in/anumoy-dasmaji-677255404" target="_blank" rel="noopener">linkedin.com/in/anumoy-dasmaji-677255404</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Engineering student and builder specializing in <b>Data Science</b>, <b>System Design</b>, and <b>Interactive AI Systems</b>.
+        Experienced in designing end-to-end machine learning and signal-processing pipelines, real-time streaming LLM telemetry interfaces,
+        and browser-native audio synthesis applications deployed to production.
+      </p>
+    </section>
+
+    <section>
+      <h2>Areas of Focus &amp; Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-lbl">Data Science &amp; ML</div>
+        <div>Exploratory Data Analysis, Feature Engineering, NLP, Tokenization, Mel-Spectrograms, Formant Synthesis, FFT Analysis, Model Evaluation</div>
+
+        <div class="skill-lbl">System Design</div>
+        <div>End-to-End Pipelines, SSE Token Streaming, Latency &amp; Throughput Telemetry (TTFT, T/s), REST API Integration, Graceful Fallback Architectures</div>
+
+        <div class="skill-lbl">Languages &amp; Web</div>
+        <div>Python, NumPy, Pandas, JavaScript (ES6+), HTML5, CSS3, Canvas 2D, Web Audio API, Web Speech API</div>
+
+        <div class="skill-lbl">Tools &amp; Deployment</div>
+        <div>Git, GitHub, Vercel, Groq LPU API, Whisper ASR, Chrome DevTools</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">PulseLPU — Groq LLM Playground, Battle Arena &amp; Whisper Lab</span>
+          <span class="item-links">
+            <a href="https://anumoy-groq-playground.vercel.app" target="_blank" rel="noopener">Live Demo</a> ·
+            <a href="https://github.com/anumoydasmaji-cpu/anumoy-groq-playground" target="_blank" rel="noopener">GitHub</a>
+          </span>
+        </div>
+        <div class="tech-line">System Design · SSE Streaming · Groq API · Whisper ASR · JavaScript · Vercel</div>
+        <ul>
+          <li>Engineered a low-latency LLM studio supporting real-time Server-Sent Events (SSE) token streaming, configurable hyperparameters (Temperature, Top-P, Max Tokens, Stop Sequences, JSON Mode), and a built-in LPU simulator fallback.</li>
+          <li>Built a live telemetry pipeline measuring <b>Time-to-First-Token (TTFT)</b>, end-to-end latency, token throughput (<b>T/s</b>), and per-request cost, plus a Chain-of-Thought (<code>&lt;think&gt;</code>) reasoning inspector for reasoning models.</li>
+          <li>Implemented a concurrent <b>Multi-Model Battle Arena</b> to benchmark two models head-to-head and a <b>Whisper Audio Lab</b> featuring live microphone recording with a Canvas frequency visualizer.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">VoxForge — Interactive Text-to-Speech AI Lab</span>
+          <span class="item-links">
+            <a href="https://anumoy-tts-ai.vercel.app" target="_blank" rel="noopener">Live Demo</a> ·
+            <a href="https://github.com/anumoydasmaji-cpu/anumoy-tts-ai" target="_blank" rel="noopener">GitHub</a>
+          </span>
+        </div>
+        <div class="tech-line">Data Science · Digital Signal Processing · Web Audio API · Web Speech API · JavaScript</div>
+        <ul>
+          <li>Designed a 5-stage Text-to-Speech pipeline visualizer covering <b>Text Normalization</b> (currency, ordinals, time, acronyms), <b>Grapheme-to-Phoneme (G2P)</b> lexicon + letter-to-sound rules, and <b>Prosody</b> (F0 pitch contour &amp; duration planning).</li>
+          <li>Computed and rendered an interactive <b>80-band Mel-Spectrogram</b> heatmap (10 ms frames, 0–8 kHz, hover inspection) alongside a synchronized waveform playhead.</li>
+          <li>Built a browser-native <b>source-filter formant vocoder</b> using Web Audio API bandpass filters and offline rendering, supporting 16-bit mono <b>WAV export</b>.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Developer Portfolio &amp; GitHub Profile</span>
+          <span class="item-links">
+            <a href="https://anumoy-portfolio.vercel.app" target="_blank" rel="noopener">Live Demo</a> ·
+            <a href="https://github.com/anumoydasmaji-cpu/anumoy-portfolio" target="_blank" rel="noopener">GitHub</a>
+          </span>
+        </div>
+        <div class="tech-line">HTML5 · CSS3 · JavaScript · Responsive Design · Vercel</div>
+        <ul>
+          <li>Built and deployed a responsive dark/light portfolio highlighting Data Science and System Design focus areas, filterable skill categories, and live project demos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Credentials</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Undergraduate Engineering Program — University Registration No. (URN): E26B07F0715</span>
+          <span class="item-links">2026</span>
+        </div>
+        <div class="tech-line">Focus Areas: Data Science, System Design, Artificial Intelligence &amp; Speech Processing</div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
